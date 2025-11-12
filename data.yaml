@@ -1,0 +1,4 @@
+train: data/images
+val: data/images
+nc: 1
+names: ['pothole']
